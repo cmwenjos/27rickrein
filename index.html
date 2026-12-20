@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rickein | Bituminous Products &amp; Road Construction in Kenya</title>
+  <meta name="description" content="Rickein supplies certified bituminous products, road machinery, and bulk logistics across Kenya — including private roads." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0A0A0C',
+            asphalt: '#121216',
+            charcoal: '#1A1A20',
+            gold: {
+              300: '#F3D27A',
+              400: '#E5BC4F',
+              500: '#D4A017',
+              600: '#B8860B',
+              700: '#8F6707',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    .gravel-bg {
+      background-color: #0A0A0C;
+      background-image:
+        radial-gradient(rgba(212, 160, 23, 0.05) 1px, transparent 0),
+        radial-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 0);
+      background-size: 26px 26px;
+      background-position: 0 0, 13px 13px;
+    }
+  </style>
+</head>
+<body class="gravel-bg text-zinc-100 antialiased selection:bg-gold-500 selection:text-obsidian">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-50 border-b border-gold-500/20 bg-obsidian/95 backdrop-blur-md">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+      <a href="#top" class="flex items-center gap-3 group">
+        <div class="flex h-10 w-10 items-center justify-center rounded-md border border-gold-500/50 bg-obsidian text-gold-400 group-hover:border-gold-400 transition">
+          <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 20L9 4h6l5 16" />
+            <path d="M12 6v2" />
+            <path d="M12 11v2" />
+            <path d="M12 16v2" />
+          </svg>
+        </div>
+        <div>
+          <p class="text-base font-extrabold uppercase tracking-wider text-white leading-tight">
+            RICKEIN
+          </p>
+          <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-gold-400">
+            Bituminous Products &amp; Road Construction
+          </p>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-300">
+        <a href="#top" class="hover:text-gold-400 transition">Home</a>
+        <a href="#services" class="hover:text-gold-400 transition">Services</a>
+        <a href="#coverage" class="hover:text-gold-400 transition">Nationwide Coverage</a>
+        <a href="#quote" class="hover:text-gold-400 transition">Request Quote</a>
+      </nav>
+
+      <a href="#quote" class="rounded bg-gold-400 px-5 py-2.5 text-xs font-extrabold uppercase tracking-wider text-obsidian hover:bg-gold-300 transition">
+        Get a Quote
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="relative min-h-[78vh] flex items-center overflow-hidden border-b border-gold-500/20">
+    <!-- Exact path matching your VS Code structure: Assets/intro-road-construction.mp4 -->
+    <video
+      id="heroVideo"
+      class="absolute inset-0 h-full w-full object-cover opacity-45"
+      autoplay
+      loop
+      muted
+      playsinline
+      preload="auto"
+      poster="https://images.pexels.com/photos/1216589/pexels-photo-1216589.jpeg?auto=compress&cs=tinysrgb&w=1920"
+    >
+      <source src="Assets/intro-road-construction-compressed.mp4" type="video/mp4" />
+    </video>
+
+    <div class="absolute inset-0 bg-gradient-to-r from-obsidian via-obsidian/85 to-obsidian/60"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-obsidian/40"></div>
+
+    <div class="relative z-10 mx-auto max-w-5xl px-4 py-24 sm:px-6 lg:px-8 w-full">
+      <div class="mb-6 inline-flex items-center gap-2 rounded border border-gold-500/40 bg-obsidian/80 px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-gold-300 backdrop-blur-sm">
+        <span class="h-1.5 w-1.5 rounded-full bg-gold-400"></span>
+        Bituminous Products &amp; Road Construction
+      </div>
+
+      <h1 class="text-4xl font-extrabold tracking-tight text-white sm:text-6xl leading-[1.08]">
+        Built on <span class="text-gold-400">Solid Ground.</span>
+      </h1>
+
+      <p class="mt-5 text-xl font-medium text-zinc-100 sm:text-2xl">
+        We service everywhere in Kenya, including private roads.
+      </p>
+
+      <p class="mt-4 max-w-2xl text-sm leading-relaxed text-zinc-400 sm:text-base">
+        Certified heated bitumen supply, heavy-duty road machinery lease, and insulated tanker logistics engineered for highways, county roads, industrial yards, estates, and private access roads.
+      </p>
+
+      <div class="mt-9 flex flex-wrap items-center gap-4">
+        <a href="#services" class="rounded bg-gold-400 px-6 py-3 text-xs font-extrabold uppercase tracking-wider text-obsidian hover:bg-gold-300 transition">
+          Our 3 Core Services
+        </a>
+        <a href="#quote" class="rounded border border-gold-500/50 bg-obsidian/70 px-6 py-3 text-xs font-bold uppercase tracking-wider text-gold-300 hover:border-gold-400 hover:text-white transition backdrop-blur-sm">
+          Request a Quote
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nationwide Coverage Strip -->
+  <section id="coverage" class="border-b border-gold-500/15 bg-asphalt">
+    <div class="mx-auto grid max-w-7xl grid-cols-1 divide-y divide-zinc-800 sm:grid-cols-3 sm:divide-y-0 sm:divide-x px-4 sm:px-6 lg:px-8">
+      <div class="py-6 sm:px-6 first:sm:pl-0">
+        <p class="text-lg font-bold text-gold-400">47 Counties</p>
+        <p class="mt-1 text-sm text-zinc-400">Nationwide delivery &amp; roadworks across Kenya.</p>
+      </div>
+      <div class="py-6 sm:px-6">
+        <p class="text-lg font-bold text-gold-400">Private &amp; Public Roads</p>
+        <p class="mt-1 text-sm text-zinc-400">Estates, farms, industrial yards &amp; highways.</p>
+      </div>
+      <div class="py-6 sm:px-6 last:sm:pr-0">
+        <p class="text-lg font-bold text-gold-400">Certified Quality</p>
+        <p class="mt-1 text-sm text-zinc-400">Bitumen 80/100, 60/70, Colas (K1-60) &amp; MC-30.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Services Section (3 Services Only) -->
+  <section id="services" class="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
+    <div class="mb-12 max-w-2xl">
+      <p class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">Our Services</p>
+      <h2 class="mt-2 text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+        Bituminous Supply, Machinery &amp; Logistics
+      </h2>
+    </div>
+
+    <div class="grid gap-6 md:grid-cols-3">
+      <!-- Card 1 -->
+      <article class="flex flex-col justify-between rounded-xl border border-gold-500/20 bg-charcoal p-8 transition hover:border-gold-400/60 hover:-translate-y-1">
+        <div>
+          <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-lg border border-gold-500/30 bg-gold-500/10 text-gold-400">
+            <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <ellipse cx="12" cy="5" rx="7" ry="2.5"></ellipse>
+              <path d="M5 5v14c0 1.38 3.13 2.5 7 2.5s7-1.12 7-2.5V5"></path>
+              <path d="M5 12c0 1.38 3.13 2.5 7 2.5s7-1.12 7-2.5"></path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-white">Supply of Bituminous Products</h3>
+          <p class="mt-3 text-sm leading-relaxed text-zinc-300">
+            Bulk heated tanker and steel-drum supply of certified
+            <strong class="text-gold-300">Bitumen 80/100, Bitumen 60/70, Colas (K1-60), and MC-30 Cutback.</strong>
+          </p>
+        </div>
+        <button type="button" onclick="openServiceModal('bitumen')" class="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-gold-400 hover:text-gold-300 transition text-left">
+          View Product Grades <span aria-hidden="true">&rarr;</span>
+        </button>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="flex flex-col justify-between rounded-xl border border-gold-500/20 bg-charcoal p-8 transition hover:border-gold-400/60 hover:-translate-y-1">
+        <div>
+          <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-lg border border-gold-500/30 bg-gold-500/10 text-gold-400">
+            <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <circle cx="7" cy="17" r="3"></circle>
+              <circle cx="17.5" cy="18" r="2"></circle>
+              <path d="M10 17h5.5"></path>
+              <path d="M5 14V7h6l2 4h5v5"></path>
+              <path d="M11 7l1 4"></path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-white">Road Machinery</h3>
+          <p class="mt-3 text-sm leading-relaxed text-zinc-300">
+            Sale and project lease of heavy-duty asphalt pavers, vibratory rollers, motor graders, and automated bitumen sprayers.
+          </p>
+        </div>
+        <button type="button" onclick="openServiceModal('machinery')" class="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-gold-400 hover:text-gold-300 transition text-left">
+          View Machinery Catalog <span aria-hidden="true">&rarr;</span>
+        </button>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="flex flex-col justify-between rounded-xl border border-gold-500/20 bg-charcoal p-8 transition hover:border-gold-400/60 hover:-translate-y-1">
+        <div>
+          <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-lg border border-gold-500/30 bg-gold-500/10 text-gold-400">
+            <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <rect x="2" y="7" width="13" height="9" rx="1"></rect>
+              <path d="M15 10h4l3 3v3h-7v-6z"></path>
+              <circle cx="6.5" cy="17.5" r="1.8"></circle>
+              <circle cx="17.5" cy="17.5" r="1.8"></circle>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-white">Logistics Services</h3>
+          <p class="mt-3 text-sm leading-relaxed text-zinc-300">
+            Insulated bitumen heating tankers and multi-axle heavy haulage fleet ensuring timely, safe delivery to your roadworks site.
+          </p>
+        </div>
+        <button type="button" onclick="openServiceModal('logistics')" class="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-gold-400 hover:text-gold-300 transition text-left">
+          View Logistics Capacity <span aria-hidden="true">&rarr;</span>
+        </button>
+      </article>
+    </div>
+  </section>
+
+  <!-- Service Detail Pop-up Modal -->
+  <div id="serviceModal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/80 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="relative w-full max-w-2xl rounded-xl border border-gold-500/35 bg-charcoal shadow-2xl">
+      <div class="flex items-start justify-between border-b border-zinc-800 px-6 py-5">
+        <div>
+          <p id="modalEyebrow" class="text-[11px] font-bold uppercase tracking-[0.2em] text-gold-400"></p>
+          <h3 id="modalTitle" class="mt-1 text-2xl font-extrabold text-white"></h3>
+        </div>
+        <button type="button" onclick="closeServiceModal()" aria-label="Close popup" class="rounded-lg border border-zinc-700 p-1.5 text-zinc-400 hover:border-gold-400 hover:text-white transition">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div id="modalBody" class="max-h-[60vh] overflow-y-auto px-6 py-5 space-y-3 text-sm text-zinc-300"></div>
+
+      <div class="flex flex-wrap items-center justify-between gap-3 border-t border-zinc-800 bg-obsidian/60 px-6 py-4 rounded-b-xl">
+        <p class="text-xs text-zinc-400">Available nationwide — including private roads.</p>
+        <button id="modalQuoteBtn" type="button" class="rounded bg-gold-400 px-5 py-2.5 text-xs font-extrabold uppercase tracking-wider text-obsidian hover:bg-gold-300 transition">
+          Request Quote for This &rarr;
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quote Request Section -->
+  <section id="quote" class="border-t border-gold-500/20 bg-asphalt">
+    <div class="mx-auto grid max-w-7xl gap-12 px-4 py-20 sm:px-6 lg:grid-cols-2 lg:px-8">
+      <div>
+        <p class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">Get In Touch</p>
+        <h2 class="mt-2 text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+          Request a Quote
+        </h2>
+        <p class="mt-4 text-sm text-zinc-400 leading-relaxed">
+          We serve contractors, institutions, and private road projects anywhere in Kenya.
+        </p>
+
+        <div class="mt-8 space-y-4">
+          <a href="tel:+254720447259" class="flex items-center gap-4 rounded-xl border border-zinc-800 bg-charcoal p-4 hover:border-gold-500/50 transition">
+            <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-gold-500/15 text-gold-400">
+              <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+              </svg>
+            </div>
+            <div>
+              <p class="text-[11px] uppercase tracking-wider text-zinc-400">Call Directly</p>
+              <p class="font-semibold text-white">0720 447 259</p>
+            </div>
+          </a>
+
+          <a href="https://wa.me/254720447259?text=Hello%20Rickein%2C%20I%20would%20like%20to%20request%20a%20quote." target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 rounded-xl border border-zinc-800 bg-charcoal p-4 hover:border-gold-500/50 transition">
+            <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-gold-500/15 text-gold-400">
+              <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.46 0 .1 5.36.1 11.96c0 2.1.55 4.16 1.6 5.97L0 24l6.26-1.64a11.9 11.9 0 005.8 1.48h.01c6.6 0 11.96-5.36 11.96-11.96 0-3.2-1.24-6.2-3.51-8.4zM12.06 21.8h-.01a9.84 9.84 0 01-5.02-1.38l-.36-.21-3.72.97.99-3.63-.23-.37a9.83 9.83 0 01-1.51-5.22c0-5.44 4.42-9.86 9.87-9.86 2.63 0 5.1 1.03 6.96 2.89a9.8 9.8 0 012.89 6.97c0 5.44-4.43 9.84-9.86 9.84zm5.41-7.37c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+              </svg>
+            </div>
+            <div>
+              <p class="text-[11px] uppercase tracking-wider text-zinc-400">WhatsApp Dispatch</p>
+              <p class="font-semibold text-white">0720 447 259</p>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="rounded-xl border border-gold-500/25 bg-charcoal p-6 sm:p-8">
+        <form id="quoteForm" class="space-y-4">
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label for="name" class="block text-xs font-semibold uppercase tracking-wider text-zinc-300">Name / Company</label>
+              <input id="name" name="name" type="text" required placeholder="e.g., Jane Mwangi" class="mt-1.5 w-full rounded-lg border border-zinc-700 bg-obsidian px-4 py-2.5 text-sm text-white placeholder-zinc-500 focus:border-gold-500 focus:outline-none" />
+            </div>
+            <div>
+              <label for="phone" class="block text-xs font-semibold uppercase tracking-wider text-zinc-300">Phone / WhatsApp</label>
+              <input id="phone" name="phone" type="tel" required placeholder="07XX XXX XXX" class="mt-1.5 w-full rounded-lg border border-zinc-700 bg-obsidian px-4 py-2.5 text-sm text-white placeholder-zinc-500 focus:border-gold-500 focus:outline-none" />
+            </div>
+          </div>
+
+          <div>
+            <label for="service" class="block text-xs font-semibold uppercase tracking-wider text-zinc-300">Service</label>
+            <select id="service" name="service" required class="mt-1.5 w-full rounded-lg border border-zinc-700 bg-obsidian px-4 py-2.5 text-sm text-white focus:border-gold-500 focus:outline-none">
+              <option value="Supply of Bituminous Products">Supply of Bituminous Products (80/100, 60/70, K1-60, MC-30)</option>
+              <option value="Road Machinery">Road Machinery (Sale / Lease)</option>
+              <option value="Logistics Services">Logistics Services (Tankers &amp; Haulage)</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="location" class="block text-xs font-semibold uppercase tracking-wider text-zinc-300">Location</label>
+            <input id="location" name="location" type="text" required placeholder="e.g., Nairobi, Kikuyu, Meru" class="mt-1.5 w-full rounded-lg border border-zinc-700 bg-obsidian px-4 py-2.5 text-sm text-white placeholder-zinc-500 focus:border-gold-500 focus:outline-none" />
+          </div>
+
+          <div>
+            <label for="details" class="block text-xs font-semibold uppercase tracking-wider text-zinc-300">Details</label>
+            <textarea id="details" name="details" rows="3" placeholder="Quantities, machinery, or private road size..." class="mt-1.5 w-full rounded-lg border border-zinc-700 bg-obsidian px-4 py-2.5 text-sm text-white placeholder-zinc-500 focus:border-gold-500 focus:outline-none"></textarea>
+          </div>
+
+          <label class="flex items-start gap-2.5 text-xs text-zinc-400">
+            <input type="checkbox" required class="mt-0.5 h-4 w-4 rounded border-zinc-600 bg-obsidian text-gold-500 focus:ring-gold-500" />
+            <span>I agree to the <a href="#top" class="text-gold-400 underline">Terms of Service</a> and <a href="#top" class="text-gold-400 underline">Privacy Policy</a>.</span>
+          </label>
+
+          <button type="submit" class="w-full rounded bg-gold-400 px-6 py-3 text-xs font-extrabold uppercase tracking-wider text-obsidian hover:bg-gold-300 transition">
+            Submit Quote Request
+          </button>
+        </form>
+
+        <div id="confirmation" class="hidden mt-5 rounded-lg border border-gold-500/40 bg-obsidian p-4">
+          <p class="text-sm font-bold text-gold-400">Quote Request Ready</p>
+          <p class="mt-1 text-xs text-zinc-300">Send your details directly to our dispatch desk on WhatsApp.</p>
+          <a id="waDispatchLink" href="#" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex items-center gap-2 rounded bg-gold-400 px-4 py-2 text-xs font-bold uppercase tracking-wider text-obsidian hover:bg-gold-300 transition">
+            Send via WhatsApp (0720 447 259) &rarr;
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Corporate Footer -->
+  <footer class="border-t border-gold-500/20 bg-obsidian text-zinc-400">
+    <div class="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:grid-cols-2 lg:grid-cols-4 sm:px-6 lg:px-8">
+      <div>
+        <div class="flex items-center gap-2.5">
+          <div class="flex h-8 w-8 items-center justify-center rounded border border-gold-500/50 text-gold-400">
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 20L9 4h6l5 16" />
+              <path d="M12 6v2" />
+              <path d="M12 11v2" />
+              <path d="M12 16v2" />
+            </svg>
+          </div>
+          <span class="text-sm font-extrabold uppercase tracking-wider text-white">RICKEIN</span>
+        </div>
+        <p class="mt-3 text-xs leading-relaxed">
+          Bituminous Products &amp; Road Construction. Serving all 47 counties in Kenya, including private roads.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="text-xs font-bold uppercase tracking-wider text-white">Quick Links</h4>
+        <ul class="mt-3 space-y-2 text-xs">
+          <li><a href="#top" class="hover:text-gold-400 transition">Home</a></li>
+          <li><a href="#services" class="hover:text-gold-400 transition">Services</a></li>
+          <li><a href="#coverage" class="hover:text-gold-400 transition">Nationwide Coverage</a></li>
+          <li><a href="#quote" class="hover:text-gold-400 transition">Request Quote</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-xs font-bold uppercase tracking-wider text-white">Core Services</h4>
+        <ul class="mt-3 space-y-2 text-xs">
+          <li>Supply of Bituminous Products</li>
+          <li>Road Machinery Sale &amp; Lease</li>
+          <li>Heated Tanker &amp; Heavy Logistics</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-xs font-bold uppercase tracking-wider text-white">Contact</h4>
+        <ul class="mt-3 space-y-2 text-xs">
+          <li>Phone: <a href="tel:+254720447259" class="text-gold-400 hover:underline">0720 447 259</a></li>
+          <li>WhatsApp: <a href="https://wa.me/254720447259" target="_blank" rel="noopener noreferrer" class="text-gold-400 hover:underline">0720 447 259</a></li>
+          <li>Coverage: Everywhere in Kenya</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="border-t border-zinc-800/80">
+      <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-5 text-xs sm:flex-row sm:px-6 lg:px-8">
+        <p>&copy; <span id="year"></span> <strong class="text-zinc-200">Rickein Construction Ltd</strong>. All rights reserved.</p>
+        <p class="text-zinc-500">Built by <span class="font-semibold text-gold-400">NexaStudio</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const heroVideo = document.getElementById('heroVideo');
+    if (heroVideo) {
+      heroVideo.play().catch(() => {});
+    }
+
+    const serviceDetails = {
+      bitumen: {
+        eyebrow: 'Product Grades',
+        title: 'Supply of Bituminous Products',
+        selectValue: 'Supply of Bituminous Products',
+        html: `
+          <div class="grid gap-3 sm:grid-cols-2">
+            <div class="rounded-lg border border-zinc-800 bg-obsidian p-4">
+              <p class="font-bold text-gold-400">Bitumen 80/100</p>
+              <p class="mt-1 text-xs text-zinc-400">Standard paving grade for surface dressing, patching, and general road construction. Available in steel drums and bulk heated tankers.</p>
+            </div>
+            <div class="rounded-lg border border-zinc-800 bg-obsidian p-4">
+              <p class="font-bold text-gold-400">Bitumen 60/70</p>
+              <p class="mt-1 text-xs text-zinc-400">Harder penetration grade ideal for hot-mix asphalt concrete, heavy-traffic highways, and industrial yards.</p>
+            </div>
+            <div class="rounded-lg border border-zinc-800 bg-obsidian p-4">
+              <p class="font-bold text-gold-400">Colas (K1-60 Emulsion)</p>
+              <p class="mt-1 text-xs text-zinc-400">Rapid-setting cationic bitumen emulsion for tack coats, surface dressing, and cold-applied pothole repairs.</p>
+            </div>
+            <div class="rounded-lg border border-zinc-800 bg-obsidian p-4">
+              <p class="font-bold text-gold-400">MC-30 Cutback</p>
+              <p class="mt-1 text-xs text-zinc-400">Medium-curing prime coat designed to penetrate and bind granular base layers before asphalt surfacing.</p>
+            </div>
+          </div>
+          <p class="pt-2 text-xs text-zinc-400">All deliveries can be dispatched in sealed steel drums or bulk heated tankers straight to your site.</p>
+        `
+      },
+      machinery: {
+        eyebrow: 'Equipment Catalog',
+        title: 'Road Machinery (Sale & Lease)',
+        selectValue: 'Road Machinery',
+        html: `
+          <div class="grid gap-3 sm:grid-cols-2">
+            <div class="rounded-lg border border-zinc-800 bg-obsidian p-4">
+              <p class="font-bold text-gold-400">Asphalt Pavers</p>
+              <p class="mt-1 text-xs text-zinc-400">Track and wheeled pavers for smooth, uniform asphalt laying on highways, estates, and private access roads.</p>
+            </div>
+            <div class="rounded-lg border border-zinc-800 bg-obsidian p-4">
+              <p class="font-bold text-gold-400">Vibratory Rollers</p>
+              <p class="mt-1 text-xs text-zinc-400">Single-drum and tandem steel-drum compactors for sub-base, base course, and asphalt finishing.</p>
+            </div>
+            <div class="rounded-lg border border-zinc-800 bg-obsidian p-4">
+              <p class="font-bold text-gold-400">Motor Graders</p>
+              <p class="mt-1 text-xs text-zinc-400">Precision grading and leveling for murram, gravel, and sub-base preparation prior to priming.</p>
+            </div>
+            <div class="rounded-lg border border-zinc-800 bg-obsidian p-4">
+              <p class="font-bold text-gold-400">Automated Bitumen Sprayers</p>
+              <p class="mt-1 text-xs text-zinc-400">Calibrated distributor trucks for even application of prime coat, tack coat, and surface dressing binder.</p>
+            </div>
+          </div>
+          <p class="pt-2 text-xs text-zinc-400">Available for outright purchase or flexible daily/project-based lease with optional experienced operators.</p>
+        `
+      },
+      logistics: {
+        eyebrow: 'Fleet & Dispatch',
+        title: 'Logistics Services',
+        selectValue: 'Logistics Services',
+        html: `
+          <div class="space-y-3">
+            <div class="rounded-lg border border-zinc-800 bg-obsidian p-4">
+              <p class="font-bold text-gold-400">Insulated Bitumen Heating Tankers</p>
+              <p class="mt-1 text-xs text-zinc-400">Dedicated heated tankers maintain optimal pouring temperature during long-haul transit to minimize delays and reheating costs on site.</p>
+            </div>
+            <div class="rounded-lg border border-zinc-800 bg-obsidian p-4">
+              <p class="font-bold text-gold-400">Multi-Axle Heavy Haulage</p>
+              <p class="mt-1 text-xs text-zinc-400">Low-loaders and flatbed trucks for safe transport of road machinery, steel bitumen drums, and construction materials.</p>
+            </div>
+            <div class="rounded-lg border border-zinc-800 bg-obsidian p-4">
+              <p class="font-bold text-gold-400">Nationwide Site Delivery (47 Counties)</p>
+              <p class="mt-1 text-xs text-zinc-400">Scheduled dispatches covering major highways, county tenders, industrial parks, farms, and private estates across Kenya.</p>
+            </div>
+          </div>
+        `
+      }
+    };
+
+    const modal = document.getElementById('serviceModal');
+    const modalEyebrow = document.getElementById('modalEyebrow');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalBody = document.getElementById('modalBody');
+    const modalQuoteBtn = document.getElementById('modalQuoteBtn');
+
+    function openServiceModal(key) {
+      const info = serviceDetails[key];
+      if (!info) return;
+      modalEyebrow.textContent = info.eyebrow;
+      modalTitle.textContent = info.title;
+      modalBody.innerHTML = info.html;
+      modalQuoteBtn.onclick = function () {
+        closeServiceModal();
+        selectService(info.selectValue);
+      };
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.classList.add('overflow-hidden');
+    }
+
+    function closeServiceModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    modal.addEventListener('click', function (e) {
+      if (e.target === modal) closeServiceModal();
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+        closeServiceModal();
+      }
+    });
+
+    function selectService(serviceName) {
+      const select = document.getElementById('service');
+      if (select) select.value = serviceName;
+      document.getElementById('quote').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    document.getElementById('quoteForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const service = document.getElementById('service').value;
+      const location = document.getElementById('location').value.trim();
+      const details = document.getElementById('details').value.trim();
+
+      const msg = [
+        'Hello Rickein Construction Ltd,',
+        'I would like to request a quote:',
+        `- Name/Company: ${name}`,
+        `- Phone: ${phone}`,
+        `- Service: ${service}`,
+        `- Location: ${location}`,
+        details ? `- Details: ${details}` : ''
+      ].filter(Boolean).join('\n');
+
+      const waLink = 'https://wa.me/254720447259?text=' + encodeURIComponent(msg);
+      document.getElementById('waDispatchLink').href = waLink;
+      document.getElementById('confirmation').classList.remove('hidden');
+    });
+  </script>
+</body>
+</html>
